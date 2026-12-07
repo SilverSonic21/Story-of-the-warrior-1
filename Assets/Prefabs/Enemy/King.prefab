@@ -400,15 +400,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2b10d85703eeef2429a42f5f4ef45559, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 33.219
+      value: 33.2
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2b10d85703eeef2429a42f5f4ef45559, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.1167712
+      value: 0.14
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2b10d85703eeef2429a42f5f4ef45559, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -3.7555466
+      value: -8.6
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2b10d85703eeef2429a42f5f4ef45559, type: 3}
       propertyPath: m_LocalRotation.w
@@ -454,7 +454,7 @@ PrefabInstance:
       addedObject: {fileID: 1158828809078706042}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2b10d85703eeef2429a42f5f4ef45559, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 6818867601936739078}
+      addedObject: {fileID: 1474910066146501751}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2b10d85703eeef2429a42f5f4ef45559, type: 3}
       insertIndex: -1
       addedObject: {fileID: 8037575464015758076}
@@ -467,6 +467,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2b10d85703eeef2429a42f5f4ef45559, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3012356169514771267}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2b10d85703eeef2429a42f5f4ef45559, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6131762435857780588}
   m_SourcePrefab: {fileID: 100100000, guid: 2b10d85703eeef2429a42f5f4ef45559, type: 3}
 --- !u!1 &8309754829616466199 stripped
 GameObject:
@@ -487,14 +490,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::King
   maxHealth: 60
   kingHealthSlider: {fileID: 6628493246983089994}
-  audioSource: {fileID: 3012356169514771267}
+  audioSource: {fileID: 0}
   ebit: {fileID: 8300000, guid: f4fc27cb699ee124f9f3fe4af2d10f65, type: 3}
   damage: 6
   damageToPlayer: 10
   gate: {fileID: 0}
   gate2: {fileID: 0}
   winScreen: {fileID: 0}
---- !u!114 &6818867601936739078
+--- !u!114 &1474910066146501751
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -503,9 +506,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 8309754829616466199}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e3e01149bfd418f4d98eef9e42619b3e, type: 3}
+  m_Script: {fileID: 11500000, guid: 895f3a8c3ceab42478852453309998ca, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::EnemyMovment
+  m_EditorClassIdentifier: Assembly-CSharp::KingMovement
   moveSpeed: 3
   stoppingDistance: 2
   rotationSpeed: 10
@@ -677,6 +680,28 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!95 &6131762435857780588
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8309754829616466199}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: cd1634fd725ac8f49b8f3b927a260f0b, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!4 &8654226683560203181 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2b10d85703eeef2429a42f5f4ef45559, type: 3}

@@ -8,6 +8,7 @@ public class EnemyMovment : MonoBehaviour
     private Rigidbody rb;
 
     private Transform player;
+    public Animator animator;
 
     public float detectionRange = 12f;     
     public float loseSightRange = 18f;     
@@ -41,12 +42,14 @@ public class EnemyMovment : MonoBehaviour
         if (playerSpotted && distance > loseSightRange)
         {
             playerSpotted = false;
+            animator.SetBool("Close", false);
             //Debug.Log("Enemy lost sight of the player.");
         }
 
         
         if (playerSpotted)
         {
+            animator.SetBool("Close", true);
             Vector3 direction = (player.position - transform.position);
             direction.y = 0;
             direction.Normalize();

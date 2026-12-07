@@ -3,11 +3,13 @@ using UnityEngine;
 public class DeathScreen : MonoBehaviour
 {
     public GameObject deathUI;
+    
 
     void Start()
     {
         if (deathUI != null)
             deathUI.SetActive(false);
+        
     }
 
     public void ShowDeathScreen()

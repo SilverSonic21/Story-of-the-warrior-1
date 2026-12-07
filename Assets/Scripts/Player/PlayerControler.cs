@@ -25,6 +25,7 @@ public class PlayerControler : MonoBehaviour
 
     [Header("Sound")]
     public AudioSource audioSource;
+    public AudioSource backgroundMusic;
     public AudioClip death;
 
     [Header("Character Movement")]
@@ -38,6 +39,8 @@ public class PlayerControler : MonoBehaviour
     public UnityEngine.UI.Image damageFlash;
     public float flashSpeed = 2f;
     private float flashAlpha = 0f;
+
+    [Header ("DeathScreen")]
     public DeathScreen deathScreen;
 
    
@@ -48,6 +51,7 @@ public class PlayerControler : MonoBehaviour
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
         UpdateHealthUI();
+        
     }
 
     void Update()
@@ -158,16 +162,21 @@ public class PlayerControler : MonoBehaviour
 
     void Die()
     {
-        //Debug.Log("Player has died.");
         canMove = false;
+
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
 
+
         DeathScreen screen = FindAnyObjectByType<DeathScreen>();
         if (screen != null)
+        {
         screen.ShowDeathScreen();
-        audioSource.PlayOneShot(death);
+        }
 
+        backgroundMusic.Stop();
+        audioSource.PlayOneShot(death);
+        
         Time.timeScale = 0f;
     }
 

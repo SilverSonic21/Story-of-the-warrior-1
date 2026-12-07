@@ -101,7 +101,7 @@ Material:
     - _Amplitude: 1
     - _Blend: 0
     - _BlendModePreserveSpecular: 1
-    - _BlendS: 0.02
+    - _BlendS: 0
     - _BumpScale: 1
     - _ClearCoatMask: 0
     - _ClearCoatSmoothness: 0
